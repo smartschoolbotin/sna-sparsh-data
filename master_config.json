@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T18:12:26.787Z",
+  "updatedAt": "2026-12-03T18:16:39.815Z",
   "latestExtVersion": 8.5,
-  "latestLibVersion": 32,
+  "latestLibVersion": 41,
   "minRequiredVersion": 8,
-  "libraryVersionMessage": "\"Library 32 લાઈવ છે. અપડેટ કરો – નવા fixes સાથે.\"",
+  "libraryVersionMessage": "\"Library 41 લાઈવ છે. Auto-Sync & નવા Fixes માટે અપડેટ કરો.\"",
   "templateCopyUrl": "https://docs.google.com/spreadsheets/d/1boDhnUmu60oGIayLflchMXlVn96ObsjRRBJinjg51mk/copy",
   "rules": {
     "workflows": {
@@ -75,7 +75,7 @@
       "3_targeted_kill_switches": []
     },
     "adminUdise": "24160400401",
-    "templateVersion": "32 (LATEST - UPDATE LIB TO 32)"
+    "templateVersion": "41 (LATEST - UPDATE LIB TO 41)"
   },
   "components": [
     {
