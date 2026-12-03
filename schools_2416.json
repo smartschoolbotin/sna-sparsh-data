@@ -10,17 +10,6 @@
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
   },
-  "24160400402": {
-    "name": "PM SHRI CHANDANA PS",
-    "planType": "PM SHRI + LOCAL FUND COMBO (₹501)",
-    "schemes": "GJ302, LOCAL, PRIMARY_SCHOOL, GJ209",
-    "expiry": "27-09-2026",
-    "pin": "4110",
-    "sig": "52C613",
-    "district": "KHEDA",
-    "taluka": "KHEDA",
-    "instType": "PRIMARY_SCHOOL"
-  },
   "24160401301": {
     "name": "KAJIPURA PS",
     "planType": "SSA + LOCAL FUND (₹501)",
@@ -28,17 +17,6 @@
     "expiry": "14-10-2027",
     "pin": "3903",
     "sig": "3BEE9F",
-    "district": "KHEDA",
-    "taluka": "KHEDA",
-    "instType": "PRIMARY_SCHOOL"
-  },
-  "24160401901": {
-    "name": "MAHIJ KUMAR SHALA",
-    "planType": "3-Day Free Demo (COMBO) - ₹0",
-    "schemes": "GJ302, GJ209, LOCAL, PRIMARY_SCHOOL",
-    "expiry": "16-10-2026",
-    "pin": "3059",
-    "sig": "7CDAE8",
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
