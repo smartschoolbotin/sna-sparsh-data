@@ -75,5 +75,16 @@
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160401602": {
+    "name": "ADASAR PRIMARY SCHOOL ",
+    "planType": "PM SHRI + SSA (Both SNA) (₹701)",
+    "schemes": "GJ302, GJ209",
+    "expiry": "04-12-2027",
+    "pin": "6480",
+    "sig": "925D73",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
