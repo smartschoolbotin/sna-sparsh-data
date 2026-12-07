@@ -119,5 +119,16 @@
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160400701": {
+    "name": "MOTA DEDARADA PRATHMIK SHALA ",
+    "planType": "3-Day Free Demo (COMBO) - ₹0",
+    "schemes": "GJ302, GJ209, LOCAL",
+    "expiry": "10-12-2026",
+    "pin": "5070",
+    "sig": "41508F",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
