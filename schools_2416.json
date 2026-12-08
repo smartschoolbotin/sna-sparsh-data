@@ -152,5 +152,16 @@
     "district": "KHEDA",
     "taluka": "MAHEMDAVAD",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160403301": {
+    "name": "PRIMARY SCHOOL VADALA",
+    "planType": "SSA Only (₹601)",
+    "schemes": "GJ209",
+    "expiry": "08-12-2027",
+    "pin": "9284",
+    "sig": "B0C580",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
