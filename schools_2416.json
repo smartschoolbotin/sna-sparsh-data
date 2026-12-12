@@ -174,5 +174,16 @@
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160402201": {
+    "name": "PAY CENTER KUMAR SHALA NAVAGAM",
+    "planType": "ALL IN ONE (PM SHRI + SSA + LOCAL) (₹801)",
+    "schemes": "GJ302, GJ209, LOCAL",
+    "expiry": "12-12-2027",
+    "pin": "4367",
+    "sig": "DABAB5",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
