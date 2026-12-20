@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:57:25.766Z",
+  "updatedAt": "2026-12-20T13:12:24.905Z",
   "latestExtVersion": 8.5,
   "latestLibVersion": 41,
   "minRequiredVersion": 8,
@@ -3971,7 +3971,7 @@
       "SLS_CODE": "GJ-209",
       "CODE": "F.01.18.1",
       "NAME_EN": "1 School Grant Enrol Greater than 30 and Less than equal to 100",
-      "NAME_GU": "૧ શાળા અનુદાન નોંધણી ૩૦ થી વધુ અને ૧૦૦ થી ઓછી",
+      "NAME_GU": "૧ શાળા ગ્રાન્ટ નોંધણી ૩૦ થી વધુ અને ૧૦૦ થી ઓછી",
       "STATUS": "ACTIVE",
       "SCHEME_NAME_GUJ": "સમગ્ર શિક્ષા -GJ-209",
       "PARENT DESCRIPTION": "Composite School Grant Elementary Annual Grant up to Highest Class VIII",
