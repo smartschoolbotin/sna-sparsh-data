@@ -218,5 +218,16 @@
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160402105": {
+    "name": " HETAL BEN B BHATT ",
+    "planType": "SSA + LOCAL FUND (₹701)",
+    "schemes": "GJ209, LOCAL",
+    "expiry": "22-12-2027",
+    "pin": "6868",
+    "sig": "F0E514",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
