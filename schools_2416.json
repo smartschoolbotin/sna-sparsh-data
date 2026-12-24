@@ -295,5 +295,16 @@
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160404001": {
+    "name": "AMBALIYA BHATHA KHEDA PRATAMIK SHALA",
+    "planType": "SSA + LOCAL FUND (₹701)",
+    "schemes": "GJ209, LOCAL",
+    "expiry": "24-12-2027",
+    "pin": "9448",
+    "sig": "3EA6A4",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
