@@ -296,6 +296,17 @@
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
   },
+  "24160400088": {
+    "name": "CRC VASANA BUZARG ",
+    "planType": "SSA Only (₹601)",
+    "schemes": "GJ209",
+    "expiry": "24-12-2027",
+    "pin": "3544",
+    "sig": "E9FA52",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
+  },
   "24160404001": {
     "name": "AMBALIYA BHATHA KHEDA PRATAMIK SHALA",
     "planType": "SSA + LOCAL FUND (₹701)",
