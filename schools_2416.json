@@ -1,4 +1,15 @@
 {
+  "2416040008": {
+    "name": "CRC VASANA BUZARG ",
+    "planType": "SSA Only (₹601)",
+    "schemes": "GJ209",
+    "expiry": "24-12-2027",
+    "pin": "3544",
+    "sig": "26B7E9",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
+  },
   "24160400401": {
     "name": "CHANDANA PS",
     "planType": "PM SHRI + LOCAL FUND (₹701)",
@@ -292,17 +303,6 @@
     "expiry": "24-12-2027",
     "pin": "5463",
     "sig": "C980A8",
-    "district": "KHEDA",
-    "taluka": "KHEDA",
-    "instType": "PRIMARY_SCHOOL"
-  },
-  "24160400088": {
-    "name": "CRC VASANA BUZARG ",
-    "planType": "SSA Only (₹601)",
-    "schemes": "GJ209",
-    "expiry": "24-12-2027",
-    "pin": "3544",
-    "sig": "E9FA52",
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
