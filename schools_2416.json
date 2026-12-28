@@ -317,5 +317,16 @@
     "district": "KHEDA",
     "taluka": "KHEDA",
     "instType": "PRIMARY_SCHOOL"
+  },
+  "24160400201": {
+    "name": "BIDAJ PRIMARY SCHOOL PM SHRI - GUJARAT",
+    "planType": "SSA + LOCAL FUND (₹701)",
+    "schemes": "GJ209, LOCAL",
+    "expiry": "28-12-2027",
+    "pin": "1926",
+    "sig": "372FE3",
+    "district": "KHEDA",
+    "taluka": "KHEDA",
+    "instType": "PRIMARY_SCHOOL"
   }
 }
